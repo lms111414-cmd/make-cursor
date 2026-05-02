@@ -23,17 +23,21 @@ export function OnboardingPage({ onComplete }) {
     nextStep();
   };
 
+  const progressPercent = ((stepIndex + 1) / totalSteps) * 100;
+
   return (
     <main className="px-4 py-12">
       <QuestionStep
         question={currentQuestion}
+        stepIndex={stepIndex}
+        totalSteps={totalSteps}
         selectedOption={answers[currentQuestion.id]}
         onSelect={selectAnswer}
         onNext={handleNext}
         onPrev={prevStep}
         canGoNext={isCurrentAnswered}
         isLastStep={isLastStep}
-        progressText={`${stepIndex + 1} / ${totalSteps}`}
+        progressPercent={progressPercent}
       />
     </main>
   );

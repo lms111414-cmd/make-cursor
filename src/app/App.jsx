@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { LoadingPage } from "../pages/LoadingPage";
 import { OnboardingPage } from "../pages/OnboardingPage";
 import { ResultPage } from "../pages/ResultPage";
 import { StartPage } from "../pages/StartPage";
@@ -10,6 +11,7 @@ export function App() {
 
   const moveStart = () => setRoute(ROUTES.START);
   const moveOnboarding = () => setRoute(ROUTES.ONBOARDING);
+  const moveLoading = () => setRoute(ROUTES.LOADING);
   const moveResult = () => setRoute(ROUTES.RESULT);
 
   if (route === ROUTES.START) {
@@ -21,10 +23,14 @@ export function App() {
       <OnboardingPage
         onComplete={(submittedAnswers) => {
           setAnswers(submittedAnswers);
-          moveResult();
+          moveLoading();
         }}
       />
     );
+  }
+
+  if (route === ROUTES.LOADING) {
+    return <LoadingPage onDone={moveResult} />;
   }
 
   return <ResultPage answers={answers} onRetry={moveStart} />;

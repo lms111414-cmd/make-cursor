@@ -2,7 +2,7 @@ export const QUESTIONS = [
   {
     id: "budget",
     title: "월 예산은 어느 정도가 좋아요?",
-    options: ["5만원 이하", "5~15만원", "15만원 이상"]
+    options: ["무료", "~10만", "~20만", "~30만", "30만 이상"]
   },
   {
     id: "style",
@@ -21,8 +21,19 @@ export const QUESTIONS = [
   },
   {
     id: "goal",
-    title: "가장 중요한 운동 목적은?",
-    options: ["다이어트", "근력 향상", "스트레스 해소", "체형 교정"]
+    title: "운동 목적이 뭔가요?",
+    options: [
+      "다이어트",
+      "체형 교정",
+      "건강",
+      "SNS용",
+      "대회",
+      "사교",
+      "새 취미",
+      "스트레스"
+    ],
+    selectionType: "multi",
+    maxSelections: 3
   },
   {
     id: "time",

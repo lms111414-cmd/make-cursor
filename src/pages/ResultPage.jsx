@@ -9,7 +9,7 @@ export function ResultPage({ answers, onRetry }) {
     <main className="mx-auto max-w-3xl px-4 py-12">
       <h2 className="text-2xl font-extrabold">추천 결과</h2>
       <p className="mt-2 text-slate-600">
-        조건에 맞는 운동을 높은 적합도 순으로 보여드려요.
+        선택한 조건을 바탕으로 매칭 스코어가 높은 운동 최대 3개를 보여드려요.
       </p>
 
       {results.length === 0 ? (
