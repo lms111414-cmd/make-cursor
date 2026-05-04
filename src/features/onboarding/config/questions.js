@@ -38,6 +38,6 @@ export const QUESTIONS = [
   {
     id: "time",
     title: "주로 가능한 시간대는?",
-    options: ["아침", "점심", "저녁", "주말 중심"]
+    options: ["아침", "점심", "저녁", "주말중심"]
   }
 ];
